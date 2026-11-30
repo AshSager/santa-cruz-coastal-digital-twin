@@ -1,0 +1,9 @@
+# Large raw data — never commit; the download script re-fetches NOAA rasters,
+# and the data log records where the LiDAR came from.
+data_raw/
+data_processed/*.tif
+data_processed/*.las
+data_processed/*.laz
+*.aprx
+*.gdb/
+*.gdb

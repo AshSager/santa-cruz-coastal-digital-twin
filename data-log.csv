@@ -1,0 +1,12 @@
+layer,source,date_downloaded,datum,resolution,licence,notes
+NOAA SLR extent raster 0.0 ft,NOAA Sea Level Rise Viewer — CA Central,,MHHW,0.5-ft step raster,Public,"Extent only — no depth. https://coast.noaa.gov/slrdata/Extent_Rasters/CA/"
+NOAA SLR extent raster 1.5 ft,NOAA Sea Level Rise Viewer — CA Central,,MHHW,0.5-ft step raster,Public,"Nearest NOAA step to +0.5 m (1.64 ft). Extent only."
+NOAA SLR extent raster 3.0 ft,NOAA Sea Level Rise Viewer — CA Central,,MHHW,0.5-ft step raster,Public,"Nearest NOAA step to +1 m (3.28 ft). Extent only."
+NOAA SLR extent raster 6.5 ft,NOAA Sea Level Rise Viewer — CA Central,,MHHW,0.5-ft step raster,Public,"Nearest NOAA step to +2 m (6.56 ft). Extent only."
+2020 Santa Cruz County LiDAR,USGS 3DEP CA_SantaCruzCounty_2020_A20 / NOAA Digital Coast,,NAVD88 (Geoid 12b),0.35 m NPS; 2-ft DEM,Public,"1,804 tiles county-wide; download AOI subset only. Metadata: https://www.fisheries.noaa.gov/inport/item/63258"
+Tides — Santa Cruz 9413745,NOAA Tides & Currents,,MLLW (tides); MHHW (inundation ref),Hourly,Public,"Subordinate station, ref. Monterey 9413450. 36.9583 N, 122.0170 W."
+FEMA NFHL floodplain,FEMA National Flood Hazard Layer,,,,Public,"Zones AE / VE / X — today's regulatory floodplain."
+Santa Cruz County parcels,Santa Cruz County GIS,,,,County,"Do not publish owner names."
+Building footprints,OpenStreetMap / Microsoft,,,,Open,"QA against NAIP; county 2007-2008/2015 footprints incomplete under tree cover."
+NAIP imagery,USDA NAIP,,,,Public,"Drape in scene."
+Sentinel-2,Google Earth Engine,,,,Public,"10 m — analysis panel only, not LiDAR-sharp."
