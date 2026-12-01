@@ -1,6 +1,6 @@
 # Santa Cruz Coastal Digital Twin
 
-A live 3D twin of the Santa Cruz waterfront — LiDAR terrain, buildings, tides,
+A 3D twin of the Santa Cruz waterfront; LiDAR terrain, buildings, tides,
 and sea-level rise you can explore in the browser.
 
 **Live links**
