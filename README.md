@@ -69,20 +69,6 @@ validation: **1.5 ft ≈ +0.5 m** (1.64 ft), **3.0 ft ≈ +1 m** (3.28 ft),
    River Mouth, Harbor); StoryMap (6–8 sections, one claim each); freeze
    repo; atlas PDFs; resume bullets with real numbers. 
 
-## Session 1 checklist
-
-- [ ] Create the folders above; start this README.
-- [ ] Download the 2020 LiDAR tiles intersecting the frozen extent (via USGS
-      3DEP / NOAA Digital Coast Data Access Viewer — the old USGS FTP path in
-      the metadata is not the route to rely on).
-- [ ] Run `python scripts/download_noaa_slr.py` — downloads the CA Central
-      0.0 / 1.5 / 3.0 / 6.5 ft extent rasters into `data_raw/noaa_slr/`.
-- [ ] Start `data-log.csv`: layer, source, date downloaded, datum,
-      resolution, licence.
-- [ ] Build the DTM, run one profile across West Cliff, save a bookmarked 3D
-      view. If that view looks right, you have a project.
-- [ ] Write the StoryMap outline (6 headings, no prose yet).
-
 ## QA / limits
 
 - Scenario vs. NOAA extent agreement stats, datum conversion applied,
