@@ -4,8 +4,8 @@ A 3D twin of the Santa Cruz waterfront; LiDAR terrain, buildings, tides,
 and sea-level rise you can explore in the browser.
 
 **Live links**
-- Web Scene (ArcGIS Online): _TODO — paste public link here_
-- StoryMap: _TODO — paste public link here_
+- Web Scene (ArcGIS Online):
+- StoryMap:
 - Portfolio: https://ashsager.odoo.com
 
 **Study area (frozen for v1):** Natural Bridges State Beach → Santa Cruz Harbor /
