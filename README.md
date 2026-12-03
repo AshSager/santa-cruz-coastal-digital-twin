@@ -8,7 +8,7 @@ and sea-level rise you can explore in the browser.
 - StoryMap:
 - Portfolio: https://ashsager.odoo.com
 
-**Study area (frozen for v1):** Natural Bridges State Beach → Santa Cruz Harbor /
+**Study area:** Natural Bridges State Beach → Santa Cruz Harbor /
 Twin Lakes, plus the lower San Lorenzo River. About 4 miles of shoreline,
 0.5–0.75 miles inland. Centre near the Santa Cruz Wharf, about 36.96° N,
 122.02° W. E
